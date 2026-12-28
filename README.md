@@ -1,6 +1,7 @@
 # ASES website
 
 - `site/` is the finished website. Open `site/index.html` to view it. Upload everything inside `site/` to your web host.
+- `vercel.json` tells Vercel to show the `site/` folder. Keep it where it is.
 - `source/` is where you make changes. After any change, run `node ases-website/source/build.mjs` from the folder that contains `ases-website` to rebuild `site/`. This needs [Node.js](https://nodejs.org), which is free. Do not edit files in `site/` directly, because each build replaces them.
 
 ## What to edit
