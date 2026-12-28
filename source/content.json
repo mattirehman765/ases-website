@@ -1,0 +1,552 @@
+{
+ "core": [
+  {
+   "t": "Project Planning & Scheduling",
+   "d": "Development of comprehensive project schedules using Primavera P6 and Microsoft Project, including WBS development, CPM analysis, baseline programmes and resource loading."
+  },
+  {
+   "t": "Project Controls & Monitoring",
+   "d": "Monitoring project performance through planned-versus-actual progress, schedule variance analysis, performance indicators and management reporting."
+  },
+  {
+   "t": "Extension of Time (EOT)",
+   "d": "Preparation and review of Extension of Time submissions, delay analysis, impacted programmes, delay event registers and supporting documentation."
+  },
+  {
+   "t": "Cost & Budget Control",
+   "d": "Budget monitoring, cost tracking, financial progress evaluation, cash flow analysis and cost variance reporting."
+  },
+  {
+   "t": "Power BI Dashboards",
+   "d": "Development of interactive dashboards to visualize project progress, resource performance, financial information and management KPIs."
+  },
+  {
+   "t": "Professional Training",
+   "d": "Practical training programmes in Primavera P6, Microsoft Power BI, PlanSwift, Bluebeam and integrated project controls."
+  }
+ ],
+ "why": [
+  {
+   "t": "Engineering-Based Solutions",
+   "d": "Practical solutions supported by engineering and project management knowledge."
+  },
+  {
+   "t": "Professional Project Controls",
+   "d": "Structured monitoring of schedule, cost, resources and performance."
+  },
+  {
+   "t": "Technology-Driven Reporting",
+   "d": "Modern digital tools for effective project visualization and analysis."
+  },
+  {
+   "t": "Customized Solutions",
+   "d": "Services tailored to project requirements and client expectations."
+  },
+  {
+   "t": "Professional Development",
+   "d": "Practical training to develop industry-relevant technical skills."
+  },
+  {
+   "t": "Client-Focused Approach",
+   "d": "Commitment to clear communication and professional service delivery."
+  }
+ ],
+ "industries": [
+  "Buildings and Infrastructure",
+  "Roads and Highways",
+  "Hydropower and Energy",
+  "Irrigation and Water Resources",
+  "Educational Institutions",
+  "Healthcare Facilities",
+  "Commercial and Industrial Developments",
+  "Renewable Energy Projects"
+ ],
+ "tools": [
+  "Primavera P6 Professional",
+  "Microsoft Project",
+  "Microsoft Power BI",
+  "MS Office",
+  "Bluebeam",
+  "PlanSwift"
+ ],
+ "values": [
+  {
+   "t": "Professionalism",
+   "d": "Maintaining professional standards and responsible service delivery."
+  },
+  {
+   "t": "Integrity",
+   "d": "Building relationships through transparency, honesty and accountability."
+  },
+  {
+   "t": "Quality",
+   "d": "Striving for accuracy, reliability and continuous improvement."
+  },
+  {
+   "t": "Innovation",
+   "d": "Adopting modern technologies and effective project management practices."
+  },
+  {
+   "t": "Collaboration",
+   "d": "Working closely with clients and project stakeholders."
+  },
+  {
+   "t": "Commitment",
+   "d": "Focusing on client requirements and project objectives."
+  }
+ ],
+ "expertise": [
+  "Project Planning and Scheduling",
+  "Primavera P6 and Microsoft Project",
+  "Critical Path Method (CPM)",
+  "Project Controls and Performance Monitoring",
+  "Cost and Budget Monitoring",
+  "Delay Analysis and EOT",
+  "Power BI Dashboard Development",
+  "Engineering Documentation",
+  "Construction Management Support",
+  "Professional Technical Training"
+ ],
+ "audience": [
+  "Construction companies and contractors",
+  "Engineering consultants",
+  "Project management consultants",
+  "Infrastructure developers",
+  "Government and private-sector organizations",
+  "Civil engineering professionals",
+  "Planning and project control engineers",
+  "Students and fresh engineering graduates",
+  "International clients requiring remote planning and scheduling services"
+ ],
+ "services": [
+  {
+   "t": "Project Planning & Scheduling",
+   "d": "We develop structured and practical project schedules to establish clear execution strategies, activity sequences and project milestones.",
+   "items": [
+    "Work Breakdown Structure (WBS) Development",
+    "Project Baseline Schedule Preparation",
+    "Critical Path Method (CPM) Scheduling",
+    "Primavera P6 Schedule Development",
+    "Microsoft Project Scheduling",
+    "Activity Duration and Logic Development",
+    "Resource Loading and Allocation",
+    "Project Milestone Planning",
+    "Schedule Updating and Monitoring",
+    "Look-Ahead Schedules",
+    "Recovery and Revised Programmes"
+   ]
+  },
+  {
+   "t": "Extension of Time (EOT) & Delay Analysis",
+   "d": "We provide technical support for the preparation and evaluation of Extension of Time submissions and construction delay analysis.",
+   "items": [
+    "Identification and Documentation of Delay Events",
+    "Delay Event Registers",
+    "Preparation of EOT Reports",
+    "Baseline Programme Review",
+    "Impacted Programme Preparation",
+    "Time Impact Analysis (TIA), where applicable",
+    "Critical Path Assessment",
+    "Delay Windows Analysis",
+    "Supporting Schedule Narratives",
+    "EOT Supporting Documentation"
+   ]
+  },
+  {
+   "t": "Budget Control & Cost Monitoring",
+   "d": "Effective cost management helps organizations maintain financial control throughout project execution.",
+   "items": [
+    "Project Budget Development and Monitoring",
+    "Cost Performance Evaluation",
+    "Planned vs. Actual Cost Analysis",
+    "Budget Variance Reporting",
+    "Cash Flow Forecasting",
+    "Cost Trend Analysis",
+    "Financial Progress Monitoring",
+    "Management Cost Reports"
+   ]
+  },
+  {
+   "t": "Progress Reporting",
+   "d": "We prepare structured progress reports to provide stakeholders with an accurate understanding of project performance.",
+   "items": [
+    "Daily, Weekly and Monthly Progress Reports",
+    "Planned vs. Actual Progress Analysis",
+    "Physical Progress Monitoring",
+    "Activity Status Tracking",
+    "Milestone Monitoring",
+    "Schedule Variance Reporting",
+    "Progress S-Curves",
+    "Management Summary Reports",
+    "Project Performance Analysis"
+   ]
+  },
+  {
+   "t": "Power BI Dashboards",
+   "d": "We develop interactive Microsoft Power BI dashboards to convert project information into meaningful visual reports.",
+   "items": [
+    "Project Progress Dashboards",
+    "Project Performance Dashboards",
+    "Planned vs. Actual Progress Visualization",
+    "Cost and Budget Dashboards",
+    "Resource Monitoring Dashboards",
+    "KPI Tracking",
+    "Schedule Performance Indicators",
+    "Management Information Systems",
+    "Automated Reporting Solutions, subject to available data integrations"
+   ]
+  },
+  {
+   "t": "Real-Time Site Progress Tracking",
+   "d": "We support digital and structured site progress monitoring to improve the visibility of construction activities.",
+   "items": [
+    "Site Progress Data Collection Frameworks",
+    "Activity-Wise Progress Tracking",
+    "Work Completion Monitoring",
+    "Daily Progress Recording",
+    "Planned vs. Actual Site Progress",
+    "Site Progress Dashboards",
+    "Reporting and Performance Visualization"
+   ]
+  },
+  {
+   "t": "Risk Assessment & Management",
+   "d": "We support project teams in identifying, evaluating and monitoring risks that may affect project objectives.",
+   "items": [
+    "Project Risk Identification",
+    "Risk Register Preparation",
+    "Qualitative Risk Assessment",
+    "Risk Prioritization",
+    "Risk Response Planning",
+    "Risk Monitoring",
+    "Risk Reporting"
+   ]
+  },
+  {
+   "t": "Contractor Coordination",
+   "d": "We provide project coordination and management support to improve communication between project stakeholders.",
+   "items": [
+    "Project Coordination",
+    "Activity Interface Monitoring",
+    "Schedule Coordination",
+    "Progress Review Meetings Support",
+    "Action Point Tracking",
+    "Subcontractor Progress Monitoring",
+    "Coordination Reporting"
+   ]
+  },
+  {
+   "t": "BOQ Preparation & Review",
+   "d": "We provide quantity surveying and Bill of Quantities support for construction and engineering projects.",
+   "items": [
+    "Quantity Take-Offs",
+    "BOQ Preparation",
+    "BOQ Verification and Review",
+    "Quantity Estimation",
+    "Item-Wise Cost Evaluation",
+    "BOQ Comparison",
+    "Variation Quantity Assessment",
+    "Measurement and Documentation Support"
+   ]
+  },
+  {
+   "t": "Quality Assurance & Quality Control (QA/QC)",
+   "d": "We support project quality management through structured documentation, monitoring and coordination.",
+   "items": [
+    "Quality Documentation Support",
+    "Inspection and Test Plan (ITP) Preparation Support",
+    "Inspection Request Tracking",
+    "Material Approval Monitoring",
+    "Non-Conformance Report (NCR) Tracking",
+    "Quality Inspection Records",
+    "Quality Reporting",
+    "Documentation and Compliance Monitoring"
+   ]
+  },
+  {
+   "t": "Health, Safety & Environment (HSE)",
+   "d": "We support project teams in organizing and monitoring HSE-related project documentation and reporting.",
+   "items": [
+    "HSE Documentation Support",
+    "Safety Performance Monitoring",
+    "HSE Reporting",
+    "Safety Inspection Tracking",
+    "Incident Reporting Documentation",
+    "Environmental Monitoring Records",
+    "HSE Compliance Tracking"
+   ]
+  },
+  {
+   "t": "Closeout & Final Handover Documentation",
+   "d": "We support project teams in organizing project completion records and final handover documentation.",
+   "items": [
+    "Project Closeout Documentation",
+    "As-Built Documentation Tracking",
+    "Final Progress Reports",
+    "Snag List Monitoring",
+    "Outstanding Work Tracking",
+    "Operation & Maintenance (O&M) Documentation Tracking",
+    "Final Quantity and Measurement Records",
+    "Handover Document Registers",
+    "Project Completion Reports"
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "t": "Primavera P6 Professional Training",
+   "d": "Learn professional project planning and scheduling using Oracle Primavera P6, one of the widely used project management scheduling applications in the construction and engineering industry.",
+   "items": [
+    "Introduction to Primavera P6",
+    "Project Creation and Configuration",
+    "Enterprise Project Structure (EPS)",
+    "Organizational Breakdown Structure (OBS)",
+    "Work Breakdown Structure (WBS)",
+    "Activity Creation and Coding",
+    "Activity Relationships and Dependencies",
+    "Critical Path Method (CPM)",
+    "Calendars and Activity Durations",
+    "Resource Creation and Assignment",
+    "Resource Loading",
+    "Project Baseline Development",
+    "Project Updating and Progress Monitoring",
+    "Schedule Analysis",
+    "Look-Ahead and Recovery Scheduling",
+    "Reports and Schedule Layouts"
+   ],
+   "who": [
+    "Civil Engineers",
+    "Planning Engineers",
+    "Project Control Engineers",
+    "Construction Professionals",
+    "Engineering Graduates",
+    "Project Managers"
+   ],
+   "outcome": ""
+  },
+  {
+   "t": "Microsoft Power BI Training",
+   "d": "Develop the skills required to transform raw project data into interactive dashboards and meaningful management reports using Microsoft Power BI.",
+   "items": [
+    "Introduction to Power BI",
+    "Power BI Desktop Interface",
+    "Data Import and Data Connections",
+    "Data Cleaning and Transformation",
+    "Power Query",
+    "Data Modeling",
+    "Relationships Between Tables",
+    "DAX Fundamentals",
+    "Calculated Columns and Measures",
+    "Data Visualization",
+    "Interactive Dashboard Development",
+    "Project Progress Reporting",
+    "KPI Development",
+    "Project Performance Dashboards",
+    "Publishing and Sharing Reports"
+   ],
+   "who": [
+    "Planning Engineers",
+    "Project Control Engineers",
+    "Data Analysts",
+    "Civil Engineers",
+    "Project Managers",
+    "Engineering Students"
+   ],
+   "outcome": ""
+  },
+  {
+   "t": "Integrated Primavera P6 & Power BI Training",
+   "d": "This integrated programme combines project scheduling and digital performance reporting. Participants learn how to develop project schedules in Primavera P6 and transform scheduling information into interactive Power BI dashboards.",
+   "items": [
+    "Primavera P6 Project Development",
+    "WBS and Activity Development",
+    "CPM Scheduling",
+    "Resource Loading",
+    "Baseline Development",
+    "Project Schedule Updating",
+    "Exporting Project Data",
+    "Power BI Data Preparation",
+    "Primavera P6 Data Integration",
+    "Project Progress Dashboard Development",
+    "Planned vs. Actual Analysis",
+    "Schedule Performance Reporting",
+    "Interactive Management Dashboards"
+   ],
+   "who": [],
+   "outcome": "Participants develop an understanding of the complete workflow from project scheduling to digital project performance reporting."
+  },
+  {
+   "t": "PlanSwift Quantity Takeoff Training",
+   "d": "Learn to measure quantities directly from digital drawings in PlanSwift and turn them into organized takeoffs for estimates and bills of quantities.",
+   "items": [
+    "Introduction to PlanSwift",
+    "Importing Drawings and Setting the Scale",
+    "Area Takeoff",
+    "Linear Takeoff",
+    "Segment Takeoff",
+    "Count Takeoff",
+    "Deducting Doors, Windows and Openings",
+    "Material, Labour and Waste Assemblies",
+    "Organizing Takeoff Items",
+    "Exporting Quantities to Excel",
+    "Takeoff and Estimate Reports"
+   ],
+   "who": [
+    "Quantity Surveyors",
+    "Estimators",
+    "Civil Engineers",
+    "Contractors",
+    "Engineering Graduates"
+   ],
+   "outcome": ""
+  },
+  {
+   "t": "Bluebeam Revu Training",
+   "d": "Learn to review, mark up, measure and compare construction drawings in Bluebeam Revu, and to share comments with the whole project team.",
+   "items": [
+    "Introduction to Bluebeam Revu",
+    "Working with PDF Drawings",
+    "Markup Tools",
+    "Tool Chest and Custom Tool Sets",
+    "Markups List and Summary Reports",
+    "Setting the Drawing Scale",
+    "Length, Area, Volume and Count Measurements",
+    "Comparing Drawing Revisions",
+    "Overlay Pages",
+    "Studio Sessions for Team Review"
+   ],
+   "who": [
+    "Civil Engineers",
+    "Site Engineers",
+    "Quantity Surveyors",
+    "Document Controllers",
+    "Project Managers"
+   ],
+   "outcome": ""
+  }
+ ],
+ "benefits": [
+  "Practical, industry-oriented learning",
+  "Software-based exercises",
+  "Understanding of real project workflows",
+  "Improved technical and reporting skills",
+  "Project-based learning approach",
+  "Professional development opportunities"
+ ],
+ "sectors": [
+  "Building and Infrastructure Projects",
+  "Hydropower and Energy Projects",
+  "Roads and Highways",
+  "Irrigation and Water Resources",
+  "Educational and Healthcare Facilities",
+  "Commercial and Industrial Projects",
+  "Project Planning and Scheduling Assignments",
+  "Project Controls and Reporting Assignments"
+ ],
+ "topics": [
+  {
+   "t": "Project Planning & Scheduling",
+   "items": [
+    "Importance of Project Planning in Construction",
+    "How to Develop a Construction Project Schedule",
+    "Understanding WBS in Primavera P6",
+    "Critical Path Method Explained",
+    "Baseline Programme vs. Updated Programme"
+   ]
+  },
+  {
+   "t": "Project Controls",
+   "items": [
+    "Understanding Planned vs. Actual Progress",
+    "How to Prepare an S-Curve",
+    "Resource Loading in Primavera P6",
+    "Project Performance Monitoring",
+    "Schedule Variance Analysis"
+   ]
+  },
+  {
+   "t": "EOT & Delay Analysis",
+   "items": [
+    "Introduction to Extension of Time",
+    "Common Causes of Construction Delays",
+    "Understanding Time Impact Analysis",
+    "Importance of Delay Event Registers",
+    "Preparation of EOT Supporting Documents"
+   ]
+  },
+  {
+   "t": "Power BI & Digital Reporting",
+   "items": [
+    "Introduction to Power BI for Planning Engineers",
+    "Construction Project Progress Dashboards",
+    "Primavera P6 and Power BI Integration",
+    "Developing Project KPI Dashboards",
+    "Automating Project Progress Reports"
+   ]
+  },
+  {
+   "t": "Career & Professional Development",
+   "items": [
+    "Career Path of a Planning Engineer",
+    "Essential Skills for Project Control Engineers",
+    "Primavera P6 Learning Roadmap",
+    "Power BI Skills for Civil Engineers",
+    "Interview Preparation for Planning Engineers"
+   ]
+  }
+ ],
+ "options": [
+  "Project Planning & Scheduling",
+  "EOT & Delay Analysis",
+  "Budget Control & Cost Monitoring",
+  "Progress Reporting",
+  "Power BI Dashboards",
+  "Engineering Consultancy",
+  "BOQ Preparation & Review",
+  "QA/QC and HSE Support",
+  "Professional Training",
+  "Other Requirements"
+ ],
+ "faqs": [
+  {
+   "q": "What services does ASES provide?",
+   "a": "ASES provides project management consultancy, engineering support, project planning and scheduling, project controls, cost monitoring, progress reporting, EOT support, Power BI dashboards and professional training."
+  },
+  {
+   "q": "Does ASES provide Primavera P6 scheduling services?",
+   "a": "Yes. ASES offers professional Primavera P6 scheduling support, including WBS development, activity sequencing, baseline preparation, resource loading, schedule updating and progress monitoring."
+  },
+  {
+   "q": "Can ASES prepare an Extension of Time (EOT) report?",
+   "a": "ASES provides technical support for EOT documentation, delay event registers, programme analysis, impacted schedules and supporting delay analysis reports, subject to project information and contractual requirements."
+  },
+  {
+   "q": "Does ASES provide Power BI dashboard development?",
+   "a": "Yes. ASES develops customized Power BI dashboards for project progress monitoring, cost reporting, performance evaluation and management information."
+  },
+  {
+   "q": "Does ASES provide services to international clients?",
+   "a": "ASES intends to serve clients in Pakistan and international markets, including remote project planning, scheduling, reporting and digital project controls assignments, subject to project requirements."
+  },
+  {
+   "q": "What training courses are offered by ASES?",
+   "a": "ASES offers Primavera P6 Professional Training, Microsoft Power BI Training, Integrated Primavera P6 & Power BI Training, PlanSwift Quantity Takeoff Training and Bluebeam Revu Training."
+  },
+  {
+   "q": "Who can join ASES training programmes?",
+   "a": "Civil engineers, planning engineers, project control professionals, engineering graduates, students and other professionals interested in project management and digital reporting can benefit from these programmes."
+  },
+  {
+   "q": "How can I request a quotation?",
+   "a": "You can contact ASES through the website inquiry form, email or telephone. Share your project scope and requirements so that an appropriate service proposal can be prepared."
+  },
+  {
+   "q": "Does ASES provide customized project management solutions?",
+   "a": "Yes. Service scope and deliverables can be tailored according to project size, requirements, available information and client expectations."
+  },
+  {
+   "q": "How can I contact ASES?",
+   "a": "You can contact our team at ases.engr@gmail.com or through the telephone numbers provided on our website."
+  }
+ ]
+}

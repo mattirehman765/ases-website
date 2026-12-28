@@ -1,0 +1,18 @@
+[
+ {
+  "image": "dashboard-s-curve.jpg",
+  "width": 1089,
+  "height": 610,
+  "title": "Project S-curve",
+  "text": "Planned and actual progress for each month, with cumulative curves. Names and amounts are hidden.",
+  "alt": "Power BI dashboard with monthly planned and actual progress bars, cumulative S-curves and payment certificate counts. Names and amounts are hidden."
+ },
+ {
+  "image": "dashboard-project-progress.jpg",
+  "width": 2000,
+  "height": 1157,
+  "title": "Project progress dashboard",
+  "text": "Contract dates, delay, SPI, earned cost and progress for each floor on one page.",
+  "alt": "Power BI dashboard with contract dates, delay in days, SPI, earned cost, a progress curve, a delay trend and planned against actual progress for each floor"
+ }
+]

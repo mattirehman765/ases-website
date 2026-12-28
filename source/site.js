@@ -1,0 +1,22 @@
+{const $=s=>document.querySelector(s),mb=$('#mb'),nav=$('#nav');
+mb.onclick=()=>{const o=nav.classList.toggle('on');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'};
+nav.addEventListener('click',e=>{if(e.target.closest('a')&&nav.classList.contains('on'))mb.click()});
+document.querySelectorAll('table.stack').forEach(t=>{const n=[...t.querySelectorAll('th')].map(x=>x.textContent);t.querySelectorAll('tbody tr').forEach(r=>[...r.cells].forEach((c,i)=>{c.dataset.l=n[i]}))});
+const q=new URLSearchParams(location.search);
+document.querySelectorAll('form[data-form]').forEach(F=>{const main=F.id=='form',E=F.dataset.email,W=F.dataset.wa,K=main&&{quotation:'Quotation request',consultation:'Consultation request',training:'Training enquiry'}[q.get('for')]||F.dataset.form,sv=F.elements['Service Required'],co=F.elements['Course'],out=F.querySelector('.sent');
+ if(q.get('service')&&sv)for(const o of sv.options)if(o.text==q.get('service'))sv.value=o.text;
+ if(q.get('course')&&co)for(const o of co.options)if(o.text==q.get('course'))co.value=o.text;
+ F.onsubmit=async e=>{e.preventDefault();const b=[...F.querySelectorAll('[name]')].filter(x=>x.value.trim()).map(x=>x.name+': '+x.value.trim()).join('\n'),p=out.querySelector('p');out.hidden=false;
+  if(F.dataset.endpoint){p.textContent='Sending…';try{const d=new FormData(F);d.append('Request',K);const r=await fetch(F.dataset.endpoint,{method:'POST',headers:{Accept:'application/json'},body:d});if(!r.ok)throw 0;p.textContent='Thank you. Your inquiry has been sent.';out.querySelector('.row').hidden=true;F.reset();return}catch{p.textContent='The form could not be sent. Please use one of these instead.'}}
+  else{p.textContent='Your email app should now open with the inquiry ready to send. If nothing opens, use one of these instead.';const a=document.createElement('a');a.href=`mailto:${E}?subject=${encodeURIComponent(K+' for ASES')}&body=${encodeURIComponent(b)}`;a.click()}
+  out.querySelector('.row').hidden=false;out.querySelector('a').href=`https://wa.me/${W}?text=${encodeURIComponent(K+'\n'+b)}`;out.querySelector('button').onclick=async ev=>{try{await navigator.clipboard.writeText(`To: ${E}\n${K}\n${b}`);ev.target.textContent='Copied'}catch{ev.target.textContent='Copy failed'}};out.scrollIntoView({block:'nearest'})}});
+const pop=$('#pop'),seen=()=>{try{sessionStorage.setItem('ases-pop','1')}catch{}},open=()=>{if(!pop.open){pop.showModal();seen()}};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href*="for=consultation"]');if(a&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey){e.preventDefault();nav.classList.contains('on')&&mb.click();open()}});
+pop.querySelector('.x').onclick=()=>pop.close();let dn=null;pop.onpointerdown=e=>{dn=e.target};pop.onclick=e=>{if(e.target==pop&&dn==pop){const r=pop.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)pop.close()}};
+let was=null;try{was=sessionStorage.getItem('ases-pop')}catch{}
+const wait=+pop.dataset.delay;if(wait&&!was&&innerWidth>700)setTimeout(()=>{if(!nav.classList.contains('on')&&!document.hidden&&!document.querySelector('dialog[open]'))open()},wait*1000);
+/* dashboard slider: arrows, swipe or arrow keys; a picture opens larger when selected */
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+document.querySelectorAll('.sl').forEach(s=>{const t=s.querySelector('.trk'),n=t.children.length,[p,x]=s.querySelectorAll('.slb button'),c=s.querySelector('.slb span');let i=0,tm;const step=()=>n>1?t.children[1].offsetLeft-t.children[0].offsetLeft:1,show=k=>{i=(k+n)%n;c.textContent=`${i+1} of ${n}`},go=k=>{show(k);t.scrollTo({left:i*step(),behavior:still?'auto':'smooth'})};
+ p.onclick=()=>go(i-1);x.onclick=()=>go(i+1);t.onscroll=()=>{clearTimeout(tm);tm=setTimeout(()=>show(Math.round(t.scrollLeft/step())),160)};t.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();go(i+d)}};
+ t.onclick=e=>{const im=e.target.closest('.zoom')?.querySelector('img');if(!im)return;let z=$('#zm');if(!z){z=document.createElement('dialog');z.id='zm';z.className='zm';z.innerHTML='<button class="btn" type="button">Close</button><div class="scroll"><img alt=""></div>';document.body.append(z);z.onclick=v=>{if(v.target==z||v.target.closest('.btn'))z.close()}}const b=z.querySelector('img');b.src=im.src;b.alt=im.alt;z.setAttribute('aria-label',im.alt);z.showModal()}})}
